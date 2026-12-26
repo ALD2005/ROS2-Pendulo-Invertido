@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="cartpole">
+    <webots>
+        <plugin type="cartpole_pkg.node_cartpole_driver.CartpoleDriver" />
+    </webots>
+</robot>
